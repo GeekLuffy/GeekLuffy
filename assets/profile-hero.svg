@@ -1,53 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Mohammad Owais Naeem — GeekLuffy">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#121214"/>
-      <stop offset="100%" stop-color="#0d0d0f"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e8b892"/>
-      <stop offset="100%" stop-color="#8fd3bf"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#2a2a2e" opacity="0.55"/>
-    </pattern>
-    <style>
-      .title { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #e8e8e8; letter-spacing: -0.02em; }
-      .sub { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #9a9a9e; }
-      .mono { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8f8f94; }
-      .tag { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #c8c8cc; }
-      .pulse { animation: pulse 2.8s ease-in-out infinite; }
-      .sweep { animation: sweep 5.5s ease-in-out infinite; }
-      .drift { animation: drift 4.2s ease-in-out infinite; }
-      @keyframes pulse {
-        0%, 100% { opacity: 0.45; }
-        50% { opacity: 1; }
-      }
-      @keyframes sweep {
-        0%, 100% { transform: translateX(0px); opacity: 0.7; }
-        50% { transform: translateX(18px); opacity: 1; }
-      }
-      @keyframes drift {
-        0%, 100% { opacity: 0.5; }
-        50% { opacity: 0.95; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .pulse, .sweep, .drift { animation: none; }
-      }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" fill="none" role="img" aria-label="Mohammad Owais Naeem — GeekLuffy">
+  <style>
+    .bg { fill: #101012; }
+    .card { fill: #141416; stroke: #262628; stroke-width: 1; }
+    .chip { fill: #18181b; stroke: #2a2a2e; stroke-width: 1; }
+    .title { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #e8e8e8; letter-spacing: -0.6px; }
+    .sub { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #9a9a9e; }
+    .mono { font: 500 12px "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8f8f94; }
+    .mono-mint { font: 500 12px "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8fd3bf; }
+    .tag { font: 600 11px "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #c8c8cc; }
+    .pulse { fill: #8fd3bf; animation: pulse 2.6s ease-in-out infinite; }
+    .sweep { animation: sweep 5.5s ease-in-out infinite; }
+    .drift { animation: drift 4s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes sweep {
+      0%, 100% { transform: translateX(0px); opacity: 0.65; }
+      50% { transform: translateX(22px); opacity: 1; }
+    }
+    @keyframes drift {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .sweep, .drift { animation: none; }
+    }
+  </style>
 
   <!-- Outer card -->
-  <rect x="1" y="1" width="878" height="178" rx="14" fill="url(#bg)" stroke="#262628" stroke-width="1.2"/>
-  <rect x="1" y="1" width="878" height="178" rx="14" fill="url(#grid)" opacity="0.65"/>
+  <rect x="1" y="1" width="878" height="178" rx="14" class="bg" stroke="#262628" stroke-width="1.2"/>
 
-  <!-- Top subtle accent hairline -->
-  <rect x="44" y="1" width="120" height="2" rx="1" fill="url(#accent)" class="sweep"/>
+  <!-- Top subtle accent line -->
+  <rect x="44" y="1" width="128" height="2" rx="1" fill="#e8b892" class="sweep"/>
 
   <!-- Left geometric mark -->
   <g transform="translate(44, 52)">
     <rect x="0" y="0" width="76" height="76" rx="18" fill="#18181b" stroke="#2d2d31" stroke-width="1.2"/>
-    <path d="M21 24 H55 L42 38 H21 Z" fill="#e8e892"/>
+    <path d="M21 24 H55 L42 38 H21 Z" fill="#e8b892"/>
     <path d="M55 52 H21 L34 38 H55 Z" fill="#8fd3bf"/>
   </g>
 
@@ -55,30 +45,30 @@
   <text x="148" y="84" class="title">Mohammad Owais Naeem</text>
   <text x="148" y="110" class="sub">Systems &amp; Full-Stack Engineer · Open-Source Builder · India</text>
 
-  <!-- Subtle domain chips -->
+  <!-- Domain chips -->
   <g transform="translate(148, 128)">
-    <rect x="0" y="0" width="56" height="22" rx="6" fill="#18181b" stroke="#2a2a2e"/>
+    <rect x="0" y="0" width="56" height="22" rx="6" class="chip"/>
     <text x="28" y="15" text-anchor="middle" class="tag">Rust</text>
 
-    <rect x="64" y="0" width="62" height="22" rx="6" fill="#18181b" stroke="#2a2a2e"/>
+    <rect x="64" y="0" width="62" height="22" rx="6" class="chip"/>
     <text x="95" y="15" text-anchor="middle" class="tag">Win32</text>
 
-    <rect x="134" y="0" width="88" height="22" rx="6" fill="#18181b" stroke="#2a2a2e"/>
+    <rect x="134" y="0" width="88" height="22" rx="6" class="chip"/>
     <text x="178" y="15" text-anchor="middle" class="tag">TypeScript</text>
 
-    <rect x="230" y="0" width="64" height="22" rx="6" fill="#18181b" stroke="#2a2a2e"/>
+    <rect x="230" y="0" width="64" height="22" rx="6" class="chip"/>
     <text x="262" y="15" text-anchor="middle" class="tag">Python</text>
 
-    <rect x="302" y="0" width="52" height="22" rx="6" fill="#18181b" stroke="#2a2a2e"/>
+    <rect x="302" y="0" width="52" height="22" rx="6" class="chip"/>
     <text x="328" y="15" text-anchor="middle" class="tag">AI</text>
   </g>
 
-  <!-- Right subtle telemetry block -->
-  <g transform="translate(656, 56)">
-    <rect x="0" y="0" width="180" height="68" rx="10" fill="#141416" stroke="#262628"/>
-    <circle cx="18" cy="22" r="4" fill="#8fd3bf" class="pulse"/>
-    <text x="30" y="26" class="mono" fill="#8fd3bf">@GeekLuffy</text>
-    <line x1="14" y1="38" x2="166" y2="38" stroke="#232326"/>
+  <!-- Right status card -->
+  <g transform="translate(650, 56)">
+    <rect x="0" y="0" width="186" height="68" rx="10" class="card"/>
+    <circle cx="18" cy="22" r="4" class="pulse"/>
+    <text x="30" y="26" class="mono-mint">@GeekLuffy</text>
+    <line x1="14" y1="38" x2="172" y2="38" stroke="#232326"/>
     <text x="14" y="54" class="mono drift">shipping · ZeroDrag v1.0.1</text>
   </g>
 </svg>
