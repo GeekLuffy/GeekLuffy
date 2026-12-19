@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Muhammad Owais Naeem — GeekLuffy">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Mohammad Owais Naeem — GeekLuffy">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#121214"/>
@@ -52,7 +52,7 @@
   </g>
 
   <!-- Identity copy -->
-  <text x="148" y="84" class="title">Muhammad Owais Naeem</text>
+  <text x="148" y="84" class="title">Mohammad Owais Naeem</text>
   <text x="148" y="110" class="sub">Systems &amp; Full-Stack Engineer · Open-Source Builder · India</text>
 
   <!-- Subtle domain chips -->
