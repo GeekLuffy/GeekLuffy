@@ -1,6 +1,6 @@
 <div align="center">
 
-# Owais Naeem
+# Muhammad Owais Naeem
 
 **Systems & Full-Stack Engineer · Open-Source Builder · India**
 
