@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GeekLuffy/GeekLuffy/main/assets/profile-hero.svg?v=2" width="100%" alt="Mohammad Owais Naeem — GeekLuffy" />
+  <img src="assets/profile-hero.svg" width="100%" alt="Mohammad Owais Naeem — GeekLuffy" />
 </div>
 
 <p align="center">
