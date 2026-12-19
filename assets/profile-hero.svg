@@ -3,14 +3,13 @@
     .bg { fill: #101012; }
     .card { fill: #141416; stroke: #262628; stroke-width: 1; }
     .chip { fill: #18181b; stroke: #2a2a2e; stroke-width: 1; }
-    .title { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #e8e8e8; letter-spacing: -0.6px; }
+    .title { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #e8e8e8; letter-spacing: -0.5px; }
     .sub { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #9a9a9e; }
     .mono { font: 500 12px "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8f8f94; }
     .mono-mint { font: 500 12px "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8fd3bf; }
     .tag { font: 600 11px "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #c8c8cc; }
     .pulse { fill: #8fd3bf; animation: pulse 2.6s ease-in-out infinite; }
     .sweep { animation: sweep 5.5s ease-in-out infinite; }
-    .drift { animation: drift 4s ease-in-out infinite; }
     @keyframes pulse {
       0%, 100% { opacity: 0.45; }
       50% { opacity: 1; }
@@ -19,12 +18,8 @@
       0%, 100% { transform: translateX(0px); opacity: 0.65; }
       50% { transform: translateX(22px); opacity: 1; }
     }
-    @keyframes drift {
-      0%, 100% { opacity: 0.55; }
-      50% { opacity: 1; }
-    }
     @media (prefers-reduced-motion: reduce) {
-      .pulse, .sweep, .drift { animation: none; }
+      .pulse, .sweep { animation: none; }
     }
   </style>
 
@@ -66,12 +61,12 @@
     <text x="328" y="15" text-anchor="middle" class="tag">AI</text>
   </g>
 
-  <!-- Right status card -->
+  <!-- Evergreen status card -->
   <g transform="translate(650, 56)">
     <rect x="0" y="0" width="186" height="68" rx="10" class="card"/>
     <circle cx="18" cy="22" r="4" class="pulse"/>
     <text x="30" y="26" class="mono-mint">@GeekLuffy</text>
     <line x1="14" y1="38" x2="172" y2="38" stroke="#232326"/>
-    <text x="14" y="54" class="mono drift">shipping · ZeroDrag v1.0.1</text>
+    <text x="14" y="54" class="mono">building in public</text>
   </g>
 </svg>
