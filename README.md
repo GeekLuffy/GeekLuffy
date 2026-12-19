@@ -1,20 +1,8 @@
 <div align="center">
-
-# Muhammad Owais Naeem
-
-**Systems & Full-Stack Engineer · Open-Source Builder · India**
-
-Building Windows-native Rust agents, edge infrastructure, and applied AI tools.
-
-[![GitHub](https://img.shields.io/badge/GitHub-GeekLuffy-1e1e20?style=flat-square&logo=github&logoColor=d4d4d4&labelColor=141416)](https://github.com/GeekLuffy)
-[![daily.dev](https://img.shields.io/badge/daily.dev-geekluffy-1e1e20?style=flat-square&logo=dailydotdev&logoColor=d4d4d4&labelColor=141416)](https://app.daily.dev/geekluffy)
-[![Telegram](https://img.shields.io/badge/Telegram-@GeekLuffy-1e1e20?style=flat-square&logo=telegram&logoColor=8fd3bf&labelColor=141416)](https://t.me/GeekLuffy)
-[![Email](https://img.shields.io/badge/Email-contact.geekluffy@gmail.com-1e1e20?style=flat-square&logo=gmail&logoColor=e8b892&labelColor=141416)](mailto:contact.geekluffy@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-geekluffy-1e1e20?style=flat-square&logo=discord&logoColor=b8b8b8&labelColor=141416)](https://discord.com/users/geekluffy)
-
+  <img src="./assets/profile-hero.svg" width="100%" alt="Muhammad Owais Naeem — GeekLuffy" />
 </div>
 
----
+<br/>
 
 ### Focus
 
@@ -39,13 +27,37 @@ Building Windows-native Rust agents, edge infrastructure, and applied AI tools.
 
 ### Technical Stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Systems & Desktop** | Rust · Python · Tauri · Win32 API · FFmpeg |
-| **Web & APIs** | TypeScript · React · Next.js · Svelte · Node.js · Bun · GraphQL |
-| **Data & Storage** | MongoDB · MySQL · Redis · Supabase |
-| **AI & ML** | PyTorch · TensorFlow · OpenCV · Pandas · Jupyter |
-| **Infra & Tooling** | Docker · Git · GitHub Actions · Linux · Nginx · Vercel · AWS · GCP |
+**Systems & Desktop**
+<p>
+  <img src="https://img.shields.io/badge/Rust-1a1a1c?style=flat-square&logo=rust&logoColor=e8b892" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-1a1a1c?style=flat-square&logo=python&logoColor=8fd3bf" alt="Python" />
+  <img src="https://img.shields.io/badge/Tauri-1a1a1c?style=flat-square&logo=tauri&logoColor=d4d4d4" alt="Tauri" />
+  <img src="https://img.shields.io/badge/FFmpeg-1a1a1c?style=flat-square&logo=ffmpeg&logoColor=d4d4d4" alt="FFmpeg" />
+</p>
+
+**Web & APIs**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-1a1a1c?style=flat-square&logo=typescript&logoColor=e8b892" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-1a1a1c?style=flat-square&logo=react&logoColor=8fd3bf" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-1a1a1c?style=flat-square&logo=nextdotjs&logoColor=d4d4d4" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Svelte-1a1a1c?style=flat-square&logo=svelte&logoColor=e8b892" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Node.js-1a1a1c?style=flat-square&logo=nodedotjs&logoColor=8fd3bf" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Bun-1a1a1c?style=flat-square&logo=bun&logoColor=d4d4d4" alt="Bun" />
+  <img src="https://img.shields.io/badge/GraphQL-1a1a1c?style=flat-square&logo=graphql&logoColor=d4d4d4" alt="GraphQL" />
+</p>
+
+**AI, Data & Infrastructure**
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-1a1a1c?style=flat-square&logo=pytorch&logoColor=e8b892" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-1a1a1c?style=flat-square&logo=tensorflow&logoColor=e8b892" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/OpenCV-1a1a1c?style=flat-square&logo=opencv&logoColor=8fd3bf" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MongoDB-1a1a1c?style=flat-square&logo=mongodb&logoColor=8fd3bf" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-1a1a1c?style=flat-square&logo=redis&logoColor=d4d4d4" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-1a1a1c?style=flat-square&logo=docker&logoColor=8fd3bf" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-1a1a1c?style=flat-square&logo=linux&logoColor=d4d4d4" alt="Linux" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-1a1a1c?style=flat-square&logo=githubactions&logoColor=e8b892" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Vercel-1a1a1c?style=flat-square&logo=vercel&logoColor=d4d4d4" alt="Vercel" />
+</p>
 
 ---
 
@@ -59,6 +71,25 @@ Building Windows-native Rust agents, edge infrastructure, and applied AI tools.
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=GeekLuffy&mode=daily&background=101010&border=262628&stroke=262628&ring=e8b892&fire=e8b892&currStreakNum=d4d4d4&sideNums=d4d4d4&currStreakLabel=8fd3bf&sideLabels=8f8f8f&dates=6f6f6f&border_radius=8" height="150" alt="Contribution Streak" />
 </div>
+
+---
+
+### Connect
+
+<p align="center">
+  <a href="https://t.me/GeekLuffy">
+    <img src="https://img.shields.io/badge/Telegram-@GeekLuffy-1a1a1c?style=for-the-badge&logo=telegram&logoColor=8fd3bf&labelColor=121214" height="36" alt="Telegram" />
+  </a>
+  <a href="mailto:contact.geekluffy@gmail.com">
+    <img src="https://img.shields.io/badge/Email-contact.geekluffy@gmail.com-1a1a1c?style=for-the-badge&logo=gmail&logoColor=e8b892&labelColor=121214" height="36" alt="Email" />
+  </a>
+  <a href="https://discord.com/users/geekluffy">
+    <img src="https://img.shields.io/badge/Discord-geekluffy-1a1a1c?style=for-the-badge&logo=discord&logoColor=d4d4d4&labelColor=121214" height="36" alt="Discord" />
+  </a>
+  <a href="https://app.daily.dev/geekluffy">
+    <img src="https://img.shields.io/badge/daily.dev-geekluffy-1a1a1c?style=for-the-badge&logo=dailydotdev&logoColor=d4d4d4&labelColor=121214" height="36" alt="daily.dev" />
+  </a>
+</p>
 
 <p align="center">
   <sub>Open to collaborating on systems software, open-source developer tools, and applied AI.</sub>
