@@ -79,6 +79,6 @@
     <circle cx="18" cy="22" r="4" fill="#8fd3bf" class="pulse"/>
     <text x="30" y="26" class="mono" fill="#8fd3bf">@GeekLuffy</text>
     <line x1="14" y1="38" x2="166" y2="38" stroke="#232326"/>
-    <text x="14" y="54" class="mono" class="drift">shipping · ZeroDrag v1.0.1</text>
+    <text x="14" y="54" class="mono drift">shipping · ZeroDrag v1.0.1</text>
   </g>
 </svg>
