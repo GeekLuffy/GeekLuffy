@@ -1,8 +1,23 @@
 <div align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="Mohammad Owais Naeem — GeekLuffy" />
+  <img src="https://raw.githubusercontent.com/GeekLuffy/GeekLuffy/main/assets/profile-hero.svg?v=2" width="100%" alt="Mohammad Owais Naeem — GeekLuffy" />
 </div>
 
-<br/>
+<p align="center">
+  <a href="https://t.me/GeekLuffy">
+    <img src="https://img.shields.io/badge/Telegram-@GeekLuffy-1a1a1c?style=for-the-badge&logo=telegram&logoColor=8fd3bf&labelColor=121214" height="32" alt="Telegram" />
+  </a>
+  <a href="mailto:contact.geekluffy@gmail.com">
+    <img src="https://img.shields.io/badge/Email-contact.geekluffy@gmail.com-1a1a1c?style=for-the-badge&logo=gmail&logoColor=e8b892&labelColor=121214" height="32" alt="Email" />
+  </a>
+  <a href="https://discord.com/users/geekluffy">
+    <img src="https://img.shields.io/badge/Discord-geekluffy-1a1a1c?style=for-the-badge&logo=discord&logoColor=d4d4d4&labelColor=121214" height="32" alt="Discord" />
+  </a>
+  <a href="https://app.daily.dev/geekluffy">
+    <img src="https://img.shields.io/badge/daily.dev-geekluffy-1a1a1c?style=for-the-badge&logo=dailydotdev&logoColor=d4d4d4&labelColor=121214" height="32" alt="daily.dev" />
+  </a>
+</p>
+
+---
 
 ### Focus
 
@@ -71,25 +86,6 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=GeekLuffy&mode=daily&background=101010&border=262628&stroke=262628&ring=e8b892&fire=e8b892&currStreakNum=d4d4d4&sideNums=d4d4d4&currStreakLabel=8fd3bf&sideLabels=8f8f8f&dates=6f6f6f&border_radius=8" height="150" alt="Contribution Streak" />
 </div>
-
----
-
-### Connect
-
-<p align="center">
-  <a href="https://t.me/GeekLuffy">
-    <img src="https://img.shields.io/badge/Telegram-@GeekLuffy-1a1a1c?style=for-the-badge&logo=telegram&logoColor=8fd3bf&labelColor=121214" height="36" alt="Telegram" />
-  </a>
-  <a href="mailto:contact.geekluffy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-contact.geekluffy@gmail.com-1a1a1c?style=for-the-badge&logo=gmail&logoColor=e8b892&labelColor=121214" height="36" alt="Email" />
-  </a>
-  <a href="https://discord.com/users/geekluffy">
-    <img src="https://img.shields.io/badge/Discord-geekluffy-1a1a1c?style=for-the-badge&logo=discord&logoColor=d4d4d4&labelColor=121214" height="36" alt="Discord" />
-  </a>
-  <a href="https://app.daily.dev/geekluffy">
-    <img src="https://img.shields.io/badge/daily.dev-geekluffy-1a1a1c?style=for-the-badge&logo=dailydotdev&logoColor=d4d4d4&labelColor=121214" height="36" alt="daily.dev" />
-  </a>
-</p>
 
 <p align="center">
   <sub>Open to collaborating on systems software, open-source developer tools, and applied AI.</sub>
